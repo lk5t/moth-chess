@@ -3,9 +3,9 @@
     "moth-chess@moth.local": {
       "updates": [
         {
-          "version": "4.11.0",
-          "update_link": "https://github.com/lk5t/moth-chess/releases/download/v4.11.0/moth-chess-4.11.0-firefox.xpi",
-          "update_hash": "sha256:2219c8466bebdfccb8b3644cad370e830786ecc7936fa4051618676c57faa752"
+          "version": "4.12.0",
+          "update_link": "https://github.com/lk5t/moth-chess/releases/download/v4.12.0/moth-chess-4.12.0-firefox.xpi",
+          "update_hash": "sha256:3f3753d8f40d9bb4b0a1eb249c6c6c50f1617f81a3a2e35cd6d0f7ba16bff20a"
         }
       ]
     }
