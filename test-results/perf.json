@@ -1,0 +1,14 @@
+{
+ "homeVisibleMs": 329,
+ "mothFirstLineMs": 638,
+ "mothDepth10Ms": 1523,
+ "stockfishFirstLineMs": 1043,
+ "stockfishDepth10Ms": 1057,
+ "cachedRevisitMs": 294,
+ "heapMb": {
+  "first": 4.2,
+  "afterNavigation": 6.4,
+  "afterReloads": 5.7
+ },
+ "idleShutdownMs": 10503
+}
